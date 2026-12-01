@@ -1,0 +1,12 @@
+Passive dendrites, 1 nA for 1 ms at ten tips: Jaxley against neuron
+  x1: 671 and 563 compartments | tip: neuron 57.63 mV, Jaxley 53.57, -11.1 to -3.1% | cell body: neuron 3.398 mV, Jaxley 3.479, +1.8 to +4.8%
+  x2: 1341 and 1175 compartments | tip: neuron 57.75 mV, Jaxley 54.81, -5.9 to -1.5% | cell body: neuron 3.398 mV, Jaxley 3.436, +0.5 to +1.6%
+  x4: 2681 and 2367 compartments | tip: neuron 57.77 mV, Jaxley 55.98, -3.4 to -0.8% | cell body: neuron 3.398 mV, Jaxley 3.407, -0.2 to +0.8%
+  x8: 5361 and 4753 compartments | tip: neuron 57.78 mV, Jaxley 57.19, -1.4 to +0.0% | cell body: neuron 3.398 mV, Jaxley 3.392, -0.8 to +0.3%
+Active cell: spike peak at the cell body, and when the axon tip crosses 0 mV
+  x1 cell body, 3 nA for 2 ms: cell body peak neuron 36.4 mV at 2.025 ms, Jaxley 35.7 at 2.000 | axon tip neuron 3.800 ms, Jaxley 3.775
+  x1 tip 437, 1 nA for 1 ms: cell body peak neuron 33.1 mV at 2.850 ms, Jaxley 33.0 at 2.875 | axon tip neuron 4.575 ms, Jaxley 4.575
+  x1 tip 110, 1 nA for 1 ms: cell body peak neuron 33.3 mV at 2.925 ms, Jaxley 33.3 at 2.925 | axon tip neuron 4.675 ms, Jaxley 4.650
+  x4 cell body, 3 nA for 2 ms: cell body peak neuron 36.0 mV at 2.025 ms, Jaxley 34.9 at 2.000 | axon tip neuron 3.800 ms, Jaxley 3.800
+  x4 tip 437, 1 nA for 1 ms: cell body peak neuron 32.9 mV at 2.850 ms, Jaxley 32.8 at 2.875 | axon tip neuron 4.575 ms, Jaxley 4.575
+  x4 tip 110, 1 nA for 1 ms: cell body peak neuron 33.1 mV at 2.950 ms, Jaxley 33.1 at 2.950 | axon tip neuron 4.675 ms, Jaxley 4.675
